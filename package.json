@@ -1,0 +1,24 @@
+{
+  "name": "langchain-demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/community": "^0.3.49",
+    "@langchain/google-genai": "^0.2.16",
+    "@langchain/langgraph": "^0.4.2",
+    "@langchain/ollama": "^0.2.3",
+    "@langchain/pinecone": "^0.2.0",
+    "@pinecone-database/pinecone": "^5.0.2",
+    "dotenv": "^16.4.5",
+    "langchain": "^0.3.30",
+    "pdf-parse": "^1.1.1"
+  }
+}
